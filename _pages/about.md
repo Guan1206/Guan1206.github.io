@@ -22,6 +22,7 @@ I am a lecturer in robotics at Bristol Robotics Laboratory, University of the We
 
 I was a research associate at University of York from 2024 to 2025. I received my PhD degree from University of Liverpool, under the supervision of Dr. Shan Luo and Prof. Danushka Bollegala.
 
+<span class='anchor' id='news'></span>
 # 🔥 News
 - *09/2026*: &nbsp;🎉🎉 Our paper has been accepted to NeurIPS 2026!
 
@@ -38,13 +39,7 @@ I was a research associate at University of York from 2024 to 2025. I received m
 - *07/2025*: &nbsp;🎉🎉 I will join the Bristol Robotics Laboratory, University of the West of England as a lecturer in robotics.
 - *06/2023*: &nbsp;🎉🎉 Our paper Learn from Incomplete Tactile Data: Tactile Representation Learning with Masked Autoencoders is accepted to IROS 2023.
 - *02/2023*: &nbsp;🎉🎉 Our paper TouchRoller: A Rolling Optical Tactile Sensor for Rapid Assessment of Textures for Large Surface Areas is accepted to Sensors.
-- *17/01/2023*: &nbsp;🎉🎉 Our paper [Vis2Hap: Vision-based Haptic Rendering by Cross-modal Generation](https://arxiv.org/pdf/2301.06826.pdf) is accepted to ICRA 2023. 
-<!-- - *24/02/2022*: &nbsp;🎉🎉 One paper [on evaluating social biases in sense embeddings](https://aclanthology.org/2022.acl-long.135/) is accepted to ACL 2022 main conference.  -->
-<!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
-
-# 📝 Publications 
-
-Please check [my Google Scholar](https://scholar.google.com/citations?user=_VWaWOwAAAAJ&hl=en) for the latest publications.
+- *17/01/2023*: &nbsp;🎉🎉 Our paper [Vis2Hap: Vision-based Haptic Rendering by Cross-modal Generation](https://arxiv.org/pdf/2301.06826.pdf) is accepted to ICRA 2023.
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> -->
@@ -81,25 +76,3 @@ Please check [my Google Scholar](https://scholar.google.com/citations?user=_VWaW
 Feel free to drop me an email if you’d like me to give a talk at your event/seminar.  -->
 
 <!-- - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
-
-# 👩‍🏫 Teaching
-**University of the West of England**  
-- Lecturer, Robotic Control System, Engineering Experimentation, Engineering Practice (2025/2026)
-
-**University of Liverpool**
-- Teaching Assistant, Computer Vision (2019/2020)
-
-
-<!-- # 📚 Supervision  
-**University of Liverpool**
-- (Co-) supervised one postgraduate student’s final project in 2022
-- (Co-) supervised one undergraduate student’s final project in 2022
-- (Co-) supervised two undergraduate students’ summer projects in 2022
-- (Co-) supervised one undergraduate student’s summer project in 2021 -->
- 
-# 💻 Professional Services
-**Young-Career Editor**
-- Robot Learning
-
-**Reviewer**
-- ICRA, IROS, RAL, T-ASE, TIP
