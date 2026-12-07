@@ -1,7 +1,7 @@
 ---
 permalink: /people/
 title: "People"
-author_profile: false
+author_profile: true
 ---
 
 # 👥 People
