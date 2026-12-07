@@ -1,7 +1,7 @@
 ---
 permalink: /professional-services/
 title: "Professional Services"
-author_profile: true
+author_profile: false
 ---
 
 # 💻 Professional Services
