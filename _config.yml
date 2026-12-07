@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Guanqun Cao"
-  avatar           : "images/Guan.jpg"
+  avatar           : "/images/Guan.jpg"
   bio              : "Lecturer, BRL, University of the West of England"
   location         : "Bristol, UK"
   employer         :
