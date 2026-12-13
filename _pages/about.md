@@ -24,6 +24,7 @@ I was a research associate at University of York from 2024 to 2025. I received m
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *12/2026*: &nbsp;🎉🎉  I will serve as an Area Chair for Robotics: Science and Systems (RSS 2027).
 - *09/2026*: &nbsp;🎉🎉 Our paper has been accepted to NeurIPS 2026!
 
 - *09/2026*: &nbsp;🎉🎉 Our paper titled “Localize-Then-Decide Guarantees for LLM Judgments" has been accepted to EMNLP 2026, congratulations to Gaojie and the team!
